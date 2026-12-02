@@ -11,7 +11,7 @@ spec:
     app: raw-devloop-demo
   ports:
     - name: http
-      port: 80
+      port: 8101
       targetPort: 3000
   # Docker Desktop: external IP resolves to localhost
   # AKS: Azure provisions a public IP via cloud-provider-azure

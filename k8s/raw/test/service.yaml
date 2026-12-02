@@ -11,5 +11,5 @@ spec:
     app: raw-devloop-demo
   ports:
     - name: http
-      port: 80
+      port: 8102
       targetPort: 3000
