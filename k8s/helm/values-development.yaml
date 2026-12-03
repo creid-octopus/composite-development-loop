@@ -5,4 +5,4 @@ namespace: devloop-demo-development
 
 appEnv: Development
 
-image: ghcr.io/creid-octopus/composite-development-loop:1.0.34-sha-4905ba7
+image: ghcr.io/creid-octopus/composite-development-loop:1.0.35-sha-70cbb22
